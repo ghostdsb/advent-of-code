@@ -1,0 +1,37 @@
+n = 0
+stack = []
+
+digit = 9
+n = 0
+stack [9]
+
+digit = 8
+n = 1
+stack [9 8]
+
+digit = 7
+n = 2
+7 < stack.last() // do nothing
+
+stack = [9 8]
+
+----------------
+234234234234278
+n = 0
+stack = []
+
+digit = 2
+n = 0
+stack [2]
+
+digit = 3
+n = 1
+stack [2 3]
+
+digit = 4
+n = 2
+4 > 
+stack [2 4]
+
+digit = 2
+n = 3
