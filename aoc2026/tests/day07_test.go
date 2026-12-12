@@ -9,12 +9,12 @@ func TestSolveDay07Part1(t *testing.T) {
 	tests := []struct {
 		name  string
 		input string
-		want  int
+		want  string
 	}{
 		{
 			name:  "sample",
 			input: ``,
-			want:  0,
+			want:  "",
 		},
 	}
 
@@ -31,12 +31,12 @@ func TestSolveDay07Part2(t *testing.T) {
 	tests := []struct {
 		name  string
 		input string
-		want  int
+		want  string
 	}{
 		{
 			name:  "sample",
 			input: ``,
-			want:  0,
+			want:  "",
 		},
 	}
 

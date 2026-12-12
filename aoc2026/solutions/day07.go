@@ -163,13 +163,14 @@ func getCoordinates(coordinateStr string) Point {
 	return Point{X: x, Y: y}
 }
 
-func SolveDay07Part1(input string) int {
+func SolveDay07Part1(input string) string {
 	coordinates := ParseInstruction(input)
-	fmt.Println("Part1", coordinates["SHOVEL"].print())
-	fmt.Println("Part2", coordinates["X"].print())
-	return 0
+	shovel := coordinates["SHOVEL"].print()
+	return shovel
 }
 
-func SolveDay07Part2(input string) int {
-	return 0
+func SolveDay07Part2(input string) string {
+	coordinates := ParseInstruction(input)
+	x := coordinates["X"].print()
+	return x
 }
