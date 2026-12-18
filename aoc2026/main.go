@@ -39,6 +39,10 @@ func main() {
 		solutions.Day06(input)
 	case 7:
 		solutions.Day07(input)
+	case 8:
+		solutions.Day08(input)
+	case 9:
+		solutions.Day09(input)
 	default:
 		fmt.Printf("Day %d not implemented yet!\n", *day)
 	}
